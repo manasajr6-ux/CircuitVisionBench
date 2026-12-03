@@ -1,0 +1,132 @@
+[
+    {
+        "image": "pcb_001.png",
+        "questions": [
+            {
+                "question": "How many resistors are visible?",
+                "answer": 2
+            },
+            {
+                "question": "How many capacitors are visible?",
+                "answer": 2
+            }
+        ]
+    },
+    {
+        "image": "pcb_002.png",
+        "questions": [
+            {
+                "question": "How many resistors are visible?",
+                "answer": 2
+            },
+            {
+                "question": "How many capacitors are visible?",
+                "answer": 4
+            }
+        ]
+    },
+    {
+        "image": "pcb_003.png",
+        "questions": [
+            {
+                "question": "How many resistors are visible?",
+                "answer": 3
+            },
+            {
+                "question": "How many capacitors are visible?",
+                "answer": 2
+            }
+        ]
+    },
+    {
+        "image": "pcb_004.png",
+        "questions": [
+            {
+                "question": "How many resistors are visible?",
+                "answer": 5
+            },
+            {
+                "question": "How many capacitors are visible?",
+                "answer": 3
+            }
+        ]
+    },
+    {
+        "image": "pcb_005.png",
+        "questions": [
+            {
+                "question": "How many resistors are visible?",
+                "answer": 4
+            },
+            {
+                "question": "How many capacitors are visible?",
+                "answer": 3
+            }
+        ]
+    },
+    {
+        "image": "pcb_006.png",
+        "questions": [
+            {
+                "question": "How many resistors are visible?",
+                "answer": 2
+            },
+            {
+                "question": "How many capacitors are visible?",
+                "answer": 4
+            }
+        ]
+    },
+    {
+        "image": "pcb_007.png",
+        "questions": [
+            {
+                "question": "How many resistors are visible?",
+                "answer": 3
+            },
+            {
+                "question": "How many capacitors are visible?",
+                "answer": 2
+            }
+        ]
+    },
+    {
+        "image": "pcb_008.png",
+        "questions": [
+            {
+                "question": "How many resistors are visible?",
+                "answer": 3
+            },
+            {
+                "question": "How many capacitors are visible?",
+                "answer": 4
+            }
+        ]
+    },
+    {
+        "image": "pcb_009.png",
+        "questions": [
+            {
+                "question": "How many resistors are visible?",
+                "answer": 3
+            },
+            {
+                "question": "How many capacitors are visible?",
+                "answer": 2
+            }
+        ]
+    },
+    {
+        "image": "pcb_010.png",
+        "questions": [
+            {
+                "question": "How many resistors are visible?",
+                "answer": 5
+            },
+            {
+                "question": "How many capacitors are visible?",
+                "answer": 1
+            }
+        ]
+    }
+]

@@ -1,0 +1,3002 @@
+[
+    {
+        "image": "unseen_001.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R3"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_002.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_003.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_004.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_005.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_006.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R2"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_007.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_008.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_009.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_010.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R3"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_011.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_012.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_013.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_014.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_015.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_016.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_017.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R4"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_018.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_019.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_020.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R5"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_021.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_022.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R5"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_023.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_024.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_025.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_026.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R1"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R2"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_027.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R5"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_028.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_029.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R2"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_030.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R2"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_031.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R5"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_032.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_033.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_034.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_035.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_036.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_037.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_038.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_039.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R1"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R2"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_040.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_041.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_042.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_043.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R1"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R2"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_044.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_045.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_046.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_047.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R2"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_048.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_049.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_050.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_051.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_052.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_053.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_054.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R4"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_055.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_056.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R5"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_057.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_058.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R4"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_059.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_060.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R4"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_061.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_062.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R4"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_063.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R4"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_064.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_065.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R2"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_066.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_067.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_068.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R3"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_069.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R1"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R2"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_070.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R2"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_071.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_072.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R1"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R2"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_073.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_074.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_075.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_076.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_077.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R1"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R2"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_078.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_079.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R2"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_080.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_081.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_082.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_083.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_084.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_085.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R5"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_086.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_087.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R5"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_088.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_089.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_090.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R2"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_091.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_092.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_093.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_094.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_095.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    },
+    {
+        "image": "unseen_096.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "no"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "broken_track"
+            }
+        ]
+    },
+    {
+        "image": "unseen_097.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R5"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_098.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R4"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_099.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "R1"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 4
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R2"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "missing_resistor"
+            }
+        ]
+    },
+    {
+        "image": "unseen_100.png",
+        "questions": [
+            {
+                "category": "localization",
+                "question": "Which labelled resistor is missing? Answer none if all are present.",
+                "answer": "none"
+            },
+            {
+                "category": "counting",
+                "question": "How many resistors are present?",
+                "answer": 5
+            },
+            {
+                "category": "spatial_reasoning",
+                "question": "Which visible resistor is leftmost?",
+                "answer": "R1"
+            },
+            {
+                "category": "connectivity",
+                "question": "Is the second copper track from the top continuous?",
+                "answer": "yes"
+            },
+            {
+                "category": "classification",
+                "question": "Classify the board as normal, missing_resistor, or broken_track.",
+                "answer": "normal"
+            }
+        ]
+    }
+]

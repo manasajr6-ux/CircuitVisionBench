@@ -1,0 +1,542 @@
+[
+    {
+        "image": "board_001.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "yes"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 4
+            }
+        ],
+        "defect_type": "missing_resistor"
+    },
+    {
+        "image": "board_002.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "yes"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "broken_track"
+    },
+    {
+        "image": "board_003.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "yes"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 4
+            }
+        ],
+        "defect_type": "missing_resistor"
+    },
+    {
+        "image": "board_004.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "yes"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "broken_track"
+    },
+    {
+        "image": "board_005.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "yes"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 4
+            }
+        ],
+        "defect_type": "missing_resistor"
+    },
+    {
+        "image": "board_006.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "normal"
+    },
+    {
+        "image": "board_007.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "yes"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "broken_track"
+    },
+    {
+        "image": "board_008.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "normal"
+    },
+    {
+        "image": "board_009.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "yes"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "broken_track"
+    },
+    {
+        "image": "board_010.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "normal"
+    },
+    {
+        "image": "board_011.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "normal"
+    },
+    {
+        "image": "board_012.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "yes"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 4
+            }
+        ],
+        "defect_type": "missing_resistor"
+    },
+    {
+        "image": "board_013.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "yes"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "broken_track"
+    },
+    {
+        "image": "board_014.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "normal"
+    },
+    {
+        "image": "board_015.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "yes"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 4
+            }
+        ],
+        "defect_type": "missing_resistor"
+    },
+    {
+        "image": "board_016.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "normal"
+    },
+    {
+        "image": "board_017.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "yes"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 4
+            }
+        ],
+        "defect_type": "missing_resistor"
+    },
+    {
+        "image": "board_018.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "yes"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 4
+            }
+        ],
+        "defect_type": "missing_resistor"
+    },
+    {
+        "image": "board_019.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "normal"
+    },
+    {
+        "image": "board_020.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "yes"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "broken_track"
+    },
+    {
+        "image": "board_021.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "yes"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "broken_track"
+    },
+    {
+        "image": "board_022.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "yes"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 4
+            }
+        ],
+        "defect_type": "missing_resistor"
+    },
+    {
+        "image": "board_023.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "yes"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 4
+            }
+        ],
+        "defect_type": "missing_resistor"
+    },
+    {
+        "image": "board_024.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "normal"
+    },
+    {
+        "image": "board_025.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "yes"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 4
+            }
+        ],
+        "defect_type": "missing_resistor"
+    },
+    {
+        "image": "board_026.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "yes"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "broken_track"
+    },
+    {
+        "image": "board_027.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "yes"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "broken_track"
+    },
+    {
+        "image": "board_028.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "normal"
+    },
+    {
+        "image": "board_029.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "no"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "normal"
+    },
+    {
+        "image": "board_030.png",
+        "questions": [
+            {
+                "question": "Is a resistor missing from a labelled position?",
+                "answer": "no"
+            },
+            {
+                "question": "Is the second copper track broken?",
+                "answer": "yes"
+            },
+            {
+                "question": "How many resistors are present?",
+                "answer": 5
+            }
+        ],
+        "defect_type": "broken_track"
+    }
+]

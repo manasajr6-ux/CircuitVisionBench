@@ -1,0 +1,151 @@
+Image,Category,Question,Expected Answer,Predicted Answer,Status
+board_001.png,localization,Which labelled resistor is missing? Answer none if all are present.,R5,R5,PASS
+board_001.png,counting,How many resistors are present?,4,4,PASS
+board_001.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_001.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_001.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",missing_resistor,missing_resistor,PASS
+board_002.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_002.png,counting,How many resistors are present?,5,5,PASS
+board_002.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_002.png,connectivity,Is the second copper track from the top continuous?,no,no,PASS
+board_002.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",broken_track,broken_track,PASS
+board_003.png,localization,Which labelled resistor is missing? Answer none if all are present.,R1,R1,PASS
+board_003.png,counting,How many resistors are present?,4,4,PASS
+board_003.png,spatial_reasoning,Which visible resistor is leftmost?,R2,R2,PASS
+board_003.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_003.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",missing_resistor,missing_resistor,PASS
+board_004.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_004.png,counting,How many resistors are present?,5,5,PASS
+board_004.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_004.png,connectivity,Is the second copper track from the top continuous?,no,no,PASS
+board_004.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",broken_track,broken_track,PASS
+board_005.png,localization,Which labelled resistor is missing? Answer none if all are present.,R2,R2,PASS
+board_005.png,counting,How many resistors are present?,4,4,PASS
+board_005.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_005.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_005.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",missing_resistor,missing_resistor,PASS
+board_006.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_006.png,counting,How many resistors are present?,5,5,PASS
+board_006.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_006.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_006.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",normal,normal,PASS
+board_007.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_007.png,counting,How many resistors are present?,5,5,PASS
+board_007.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_007.png,connectivity,Is the second copper track from the top continuous?,no,no,PASS
+board_007.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",broken_track,broken_track,PASS
+board_008.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_008.png,counting,How many resistors are present?,5,5,PASS
+board_008.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_008.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_008.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",normal,normal,PASS
+board_009.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_009.png,counting,How many resistors are present?,5,5,PASS
+board_009.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_009.png,connectivity,Is the second copper track from the top continuous?,no,no,PASS
+board_009.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",broken_track,broken_track,PASS
+board_010.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_010.png,counting,How many resistors are present?,5,5,PASS
+board_010.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_010.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_010.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",normal,normal,PASS
+board_011.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_011.png,counting,How many resistors are present?,5,5,PASS
+board_011.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_011.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_011.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",normal,normal,PASS
+board_012.png,localization,Which labelled resistor is missing? Answer none if all are present.,R3,R3,PASS
+board_012.png,counting,How many resistors are present?,4,4,PASS
+board_012.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_012.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_012.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",missing_resistor,missing_resistor,PASS
+board_013.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_013.png,counting,How many resistors are present?,5,5,PASS
+board_013.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_013.png,connectivity,Is the second copper track from the top continuous?,no,no,PASS
+board_013.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",broken_track,broken_track,PASS
+board_014.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_014.png,counting,How many resistors are present?,5,5,PASS
+board_014.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_014.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_014.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",normal,normal,PASS
+board_015.png,localization,Which labelled resistor is missing? Answer none if all are present.,R2,R2,PASS
+board_015.png,counting,How many resistors are present?,4,4,PASS
+board_015.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_015.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_015.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",missing_resistor,missing_resistor,PASS
+board_016.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_016.png,counting,How many resistors are present?,5,5,PASS
+board_016.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_016.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_016.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",normal,normal,PASS
+board_017.png,localization,Which labelled resistor is missing? Answer none if all are present.,R2,R2,PASS
+board_017.png,counting,How many resistors are present?,4,4,PASS
+board_017.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_017.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_017.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",missing_resistor,missing_resistor,PASS
+board_018.png,localization,Which labelled resistor is missing? Answer none if all are present.,R3,R3,PASS
+board_018.png,counting,How many resistors are present?,4,4,PASS
+board_018.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_018.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_018.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",missing_resistor,missing_resistor,PASS
+board_019.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_019.png,counting,How many resistors are present?,5,5,PASS
+board_019.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_019.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_019.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",normal,normal,PASS
+board_020.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_020.png,counting,How many resistors are present?,5,5,PASS
+board_020.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_020.png,connectivity,Is the second copper track from the top continuous?,no,no,PASS
+board_020.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",broken_track,broken_track,PASS
+board_021.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_021.png,counting,How many resistors are present?,5,5,PASS
+board_021.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_021.png,connectivity,Is the second copper track from the top continuous?,no,no,PASS
+board_021.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",broken_track,broken_track,PASS
+board_022.png,localization,Which labelled resistor is missing? Answer none if all are present.,R4,R4,PASS
+board_022.png,counting,How many resistors are present?,4,4,PASS
+board_022.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_022.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_022.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",missing_resistor,missing_resistor,PASS
+board_023.png,localization,Which labelled resistor is missing? Answer none if all are present.,R1,R1,PASS
+board_023.png,counting,How many resistors are present?,4,4,PASS
+board_023.png,spatial_reasoning,Which visible resistor is leftmost?,R2,R2,PASS
+board_023.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_023.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",missing_resistor,missing_resistor,PASS
+board_024.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_024.png,counting,How many resistors are present?,5,5,PASS
+board_024.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_024.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_024.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",normal,normal,PASS
+board_025.png,localization,Which labelled resistor is missing? Answer none if all are present.,R3,R3,PASS
+board_025.png,counting,How many resistors are present?,4,4,PASS
+board_025.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_025.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_025.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",missing_resistor,missing_resistor,PASS
+board_026.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_026.png,counting,How many resistors are present?,5,5,PASS
+board_026.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_026.png,connectivity,Is the second copper track from the top continuous?,no,no,PASS
+board_026.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",broken_track,broken_track,PASS
+board_027.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_027.png,counting,How many resistors are present?,5,5,PASS
+board_027.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_027.png,connectivity,Is the second copper track from the top continuous?,no,no,PASS
+board_027.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",broken_track,broken_track,PASS
+board_028.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_028.png,counting,How many resistors are present?,5,5,PASS
+board_028.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_028.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_028.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",normal,normal,PASS
+board_029.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_029.png,counting,How many resistors are present?,5,5,PASS
+board_029.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_029.png,connectivity,Is the second copper track from the top continuous?,yes,yes,PASS
+board_029.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",normal,normal,PASS
+board_030.png,localization,Which labelled resistor is missing? Answer none if all are present.,none,none,PASS
+board_030.png,counting,How many resistors are present?,5,5,PASS
+board_030.png,spatial_reasoning,Which visible resistor is leftmost?,R1,R1,PASS
+board_030.png,connectivity,Is the second copper track from the top continuous?,no,no,PASS
+board_030.png,classification,"Classify the board as normal, missing_resistor, or broken_track.",broken_track,broken_track,PASS
